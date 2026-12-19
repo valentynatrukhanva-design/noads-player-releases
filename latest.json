@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "10.0",
-  "notes": "Firefox 143; обновление из приложения (Настройки → «Проверить обновление»).",
-  "files": { "armeabi-v7a": "NoAds-91-10.0-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98072688 }
+  "versionCode": 92,
+  "versionName": "10.1",
+  "notes": "Кнопка «Смотреть» больше не уводит выбор пультом к «Назад».",
+  "files": { "armeabi-v7a": "NoAds-92-10.1-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98073040 }
 }
