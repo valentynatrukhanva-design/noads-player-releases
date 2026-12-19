@@ -1,0 +1,7 @@
+{
+  "versionCode": 91,
+  "versionName": "10.0",
+  "notes": "Firefox 143; обновление из приложения (Настройки → «Проверить обновление»).",
+  "files": { "armeabi-v7a": "NoAds-91-10.0-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98072688 }
+}
