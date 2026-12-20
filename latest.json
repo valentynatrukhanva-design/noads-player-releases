@@ -1,7 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "10.8",
-  "notes": "Вход в YouTube через встроенный браузер: наведите указатель на поле и нажмите ОК — откроется окно ввода текста.",
-  "files": { "armeabi-v7a": "NoAds-99-10.8-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98571382 }
+  "versionCode": 100,
+  "versionName": "10.9",
+  "notes": "Субтитры с сайтов (HDRezka и др.): подключаются сами, включены по умолчанию, русские в приоритете.",
+  "files": { "armeabi-v7a": "NoAds-100-10.9-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98574346 }
 }
