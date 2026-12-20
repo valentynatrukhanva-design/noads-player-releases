@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "10.1",
-  "notes": "Кнопка «Смотреть» больше не уводит выбор пультом к «Назад».",
-  "files": { "armeabi-v7a": "NoAds-92-10.1-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98073040 }
+  "versionCode": 93,
+  "versionName": "10.2",
+  "notes": "Отчёт открывается быстрее; субтитры теперь видны.",
+  "files": { "armeabi-v7a": "NoAds-93-10.2-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98073616 }
 }
