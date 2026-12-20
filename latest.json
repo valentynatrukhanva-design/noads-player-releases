@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "10.11",
-  "notes": "Субтитры HDRezka: исправлен поиск; подробности о субтитрах в отчёте.",
-  "files": { "armeabi-v7a": "NoAds-102-10.11-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98577821 }
+  "versionCode": 103,
+  "versionName": "10.12",
+  "notes": "Субтитры при продолжении из «Досмотреть».",
+  "files": { "armeabi-v7a": "NoAds-103-10.12-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98578496 }
 }
