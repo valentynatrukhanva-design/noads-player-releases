@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "10.7",
-  "notes": "Вход в YouTube на приставке: страница входа открывается в браузере, а не в SmartTube.",
-  "files": { "armeabi-v7a": "NoAds-98-10.7-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98566833 }
+  "versionCode": 99,
+  "versionName": "10.8",
+  "notes": "Вход в YouTube через встроенный браузер: наведите указатель на поле и нажмите ОК — откроется окно ввода текста.",
+  "files": { "armeabi-v7a": "NoAds-99-10.8-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98571382 }
 }
