@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "10.13",
-  "notes": "YouTube: если на приставке старый встроенный SmartTube — предлагает установить актуальный.",
-  "files": { "armeabi-v7a": "NoAds-104-10.13-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98578464 }
+  "versionCode": 105,
+  "versionName": "10.14",
+  "notes": "YouTube: старый встроенный SmartTube — предложение установить актуальный; версия SmartTube проверяется при каждом открытии.",
+  "files": { "armeabi-v7a": "NoAds-105-10.14-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98578566 }
 }
