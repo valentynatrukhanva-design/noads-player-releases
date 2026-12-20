@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "10.6",
-  "notes": "Новое название AtomTV и новая круглая иконка.",
-  "files": { "armeabi-v7a": "NoAds-97-10.6-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98566784 }
+  "versionCode": 98,
+  "versionName": "10.7",
+  "notes": "Вход в YouTube на приставке: страница входа открывается в браузере, а не в SmartTube.",
+  "files": { "armeabi-v7a": "NoAds-98-10.7-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98566833 }
 }
