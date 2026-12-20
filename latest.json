@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "10.2",
-  "notes": "Отчёт открывается быстрее; субтитры теперь видны.",
-  "files": { "armeabi-v7a": "NoAds-93-10.2-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98073616 }
+  "versionCode": 95,
+  "versionName": "10.4",
+  "notes": "Вкладка YouTube (SmartTube); скрытие вкладок; обновления скачиваются в фоне.",
+  "files": { "armeabi-v7a": "NoAds-95-10.4-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98081052 }
 }
