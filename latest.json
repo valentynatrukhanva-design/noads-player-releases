@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "10.10",
-  "notes": "Субтитры привязаны к своей серии и озвучке: чужие не подставляются.",
-  "files": { "armeabi-v7a": "NoAds-101-10.10-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98575483 }
+  "versionCode": 102,
+  "versionName": "10.11",
+  "notes": "Субтитры HDRezka: исправлен поиск; подробности о субтитрах в отчёте.",
+  "files": { "armeabi-v7a": "NoAds-102-10.11-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98577821 }
 }
