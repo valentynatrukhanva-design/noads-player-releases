@@ -1,7 +1,7 @@
 {
-  "versionCode": 96,
-  "versionName": "10.5",
-  "notes": "Кнопка «Войти в YouTube на приставке».",
-  "files": { "armeabi-v7a": "NoAds-96-10.5-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98082674 }
+  "versionCode": 97,
+  "versionName": "10.6",
+  "notes": "Новое название AtomTV и новая круглая иконка.",
+  "files": { "armeabi-v7a": "NoAds-97-10.6-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98566784 }
 }
