@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "10.12",
-  "notes": "Субтитры при продолжении из «Досмотреть».",
-  "files": { "armeabi-v7a": "NoAds-103-10.12-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98578496 }
+  "versionCode": 104,
+  "versionName": "10.13",
+  "notes": "YouTube: если на приставке старый встроенный SmartTube — предлагает установить актуальный.",
+  "files": { "armeabi-v7a": "NoAds-104-10.13-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98578464 }
 }
