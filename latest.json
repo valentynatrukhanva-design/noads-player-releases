@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "10.9",
-  "notes": "Субтитры с сайтов (HDRezka и др.): подключаются сами, включены по умолчанию, русские в приоритете.",
-  "files": { "armeabi-v7a": "NoAds-100-10.9-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98574346 }
+  "versionCode": 101,
+  "versionName": "10.10",
+  "notes": "Субтитры привязаны к своей серии и озвучке: чужие не подставляются.",
+  "files": { "armeabi-v7a": "NoAds-101-10.10-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98575483 }
 }
