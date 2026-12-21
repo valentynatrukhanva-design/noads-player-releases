@@ -1,7 +1,11 @@
 {
-  "versionCode": 107,
-  "versionName": "10.16",
-  "notes": "Новая иконка.",
-  "files": { "armeabi-v7a": "NoAds-107-10.16-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98693025 }
+  "versionCode": 108,
+  "versionName": "10.17",
+  "notes": "Серии, которые сайт держит на отдельных страницах, теперь собираются в список. Если плеер сайта недоступен, приложение само пробует следующий. Поддержано больше видов плееров.",
+  "files": {
+    "armeabi-v7a": "NoAds-108-10.17-armeabi-v7a.apk"
+  },
+  "sizes": {
+    "armeabi-v7a": 98706127
+  }
 }
