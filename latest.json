@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "10.15",
+  "versionCode": 107,
+  "versionName": "10.16",
   "notes": "Новая иконка.",
-  "files": { "armeabi-v7a": "NoAds-106-10.15-armeabi-v7a.apk" },
-  "sizes": { "armeabi-v7a": 98636231 }
+  "files": { "armeabi-v7a": "NoAds-107-10.16-armeabi-v7a.apk" },
+  "sizes": { "armeabi-v7a": 98693025 }
 }
