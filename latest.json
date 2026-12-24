@@ -1,11 +1,11 @@
 {
-  "versionCode": 129,
-  "versionName": "10.38",
-  "notes": "• Главная: рекомендации со всех ваших сайтов, а не с одного.\n• Плеер: верхняя панель скрывается сама.\n• rezka: бесплатные озвучки открывают своё видео и свои серии, ролики-заглушки Premium не берутся.",
+  "versionCode": 130,
+  "versionName": "10.39",
+  "notes": "Сайты из вашего списка: находит плееры на lordserials, tvigle, rutube и других, каталоги start.ru и tnt-online; названия карточек без лишних подписей.",
   "files": {
-    "armeabi-v7a": "NoAds-129-10.38-armeabi-v7a.apk"
+    "armeabi-v7a": "NoAds-130-10.39-armeabi-v7a.apk"
   },
   "sizes": {
-    "armeabi-v7a": 98893543
+    "armeabi-v7a": 98894922
   }
 }
